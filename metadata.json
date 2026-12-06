@@ -1,0 +1,6 @@
+{
+  "name": "Gijiroku",
+  "description": "Automatic multilingual meeting audio transcription and structured Markdown minutes with executive summary, decisions, and action items.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

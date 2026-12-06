@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Noto Sans Thai", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Thai", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-washi: #F6F3EC;
+  --color-paper: #FDFBF7;
+  --color-paper-muted: #EFEAE0;
+  --color-ink: #1D1B18;
+  --color-ink-secondary: #4A453E;
+  --color-ink-muted: #6B655B;
+  --color-rule: #E5DFD3;
+  --color-rule-strong: #D2C9B8;
+  --color-shu: #C73E2C;
+  --color-shu-hover: #A93223;
+  --color-shu-soft: #F9EAE7;
+  --color-moss: #2D6A4F;
+  --color-amber-ink: #9A5512;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-washi);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-washi);
+    color: var(--color-ink);
+    min-height: 100vh;
+    line-height: 1.65;
+  }
+
+  ::selection {
+    background-color: #F3D9D4;
+    color: #1D1B18;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-shu);
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
